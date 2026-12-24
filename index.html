@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rattle 中文指南</title>
+    <script>
+      // 在页面绘制前恢复主题，避免深色模式用户看到闪白。出错时静默忽略。
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('theme')
+          if (saved === 'dark' || (!saved && matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.dataset.theme = 'dark'
+          }
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main-client.js"></script>
+  </body>
+</html>
