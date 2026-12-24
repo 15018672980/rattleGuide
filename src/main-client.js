@@ -2,7 +2,8 @@ import { createWebHistory } from 'vue-router'
 import { createApp } from './app.js'
 import './styles.css'
 
-const { app, router } = createApp(createWebHistory())
+// BASE_URL 是 Vite 的 base 配置：部署在子路径时（如 GitHub Pages）自动带上前缀。
+const { app, router } = createApp(createWebHistory(import.meta.env.BASE_URL))
 
 // 等路由解析完再挂载，保证水合时页面组件已经加载好。
 router.isReady().then(() => {

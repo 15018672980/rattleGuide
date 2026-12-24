@@ -68,6 +68,11 @@ function contentPlugin() {
   }
 }
 
+// 部署在子路径下时（比如 GitHub Pages 的 /rattleGuide/），用环境变量 BASE 指定；
+// 本地开发和部署到独立域名时保持默认的根路径。
+const base = (process.env.BASE || '/').replace(/([^/])$/, '$1/')
+
 export default defineConfig({
+  base,
   plugins: [vue(), contentPlugin()],
 })
