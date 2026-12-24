@@ -1,5 +1,10 @@
 # Rattle 中文指南
 
+
+
+
+[Rattle 中文指南页面](https://15018672980.github.io/rattleGuide/)
+
 关于 Rattle（Anthropic 开源的形式化验证编程语言）的非官方中文指南。
 
 前端是手写的 **Vue 3 + Vue Router + Vite** 工程，没有使用文档站框架。内容写在 `docs/` 下的 Markdown 里，构建时转成页面并**预渲染成完整的静态 HTML**，所以每个页面都能被搜索引擎直接抓取，不依赖脚本执行。
